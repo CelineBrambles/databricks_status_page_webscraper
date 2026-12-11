@@ -1,4 +1,34 @@
 year,month,incident_name,incident_description,status,components,locations,url,scraped_at
+2026,December,US West 2 - Lakeflow,"Impact Summary
+Between 16:40 UTC and 17:20 UTC on December 11, 2026, customers using Databricks on AWS in US West 2 may have experienced degraded availability with Declarative Pipelines and Jobs. Affected customers may have been unable to start or complete pipeline updates and job runs during this window.
+
+Symptoms
+• Pipeline updates failing with internal or timeout errors
+• Pipeline runs not progressing or failing to complete
+• Job runs remaining pending or failing unexpectedly
+
+Current Status
+The issue has been mitigated and service is operational.
+
+Next Update
+This is the final update for this incident.
+
+We apologize for any inconvenience this may have caused. If you require further details about this incident, please submit a support ticket or contact help@databricks.com.",RESOLVED,Lakeflow,US West 2,https://status.databricks.com/pages/incident/5cf02dde58a00904bda41926/6b1c4cc953e12803d516b226,2026-12-11T23:00:11Z
+2026,December,US East 1 - Lakeflow,"Impact Summary
+Between 16:27 UTC and 17:11 UTC on December 11, 2026, customers using Databricks on AWS in US East 1 may have experienced degraded performance with Declarative Pipelines and Jobs. Affected customers may have been unable to start, schedule, or complete orchestrated jobs and pipeline runs during this window.
+
+Symptoms
+• Jobs not starting on schedule, remaining pending, or failing immediately
+• Pipeline runs failing or not progressing
+• Missing or delayed job and pipeline status information
+
+Current Status
+The issue has been resolved, and all affected services have been restored.
+
+Next Update
+This is the final update for this incident.
+
+We apologize for any inconvenience this may have caused. If you require further details about this incident, please submit a support ticket or contact help@databricks.com.",RESOLVED,Lakeflow,US East 1,https://status.databricks.com/pages/incident/5cf02dde58a00904bda41926/6b1c4bd153e12803d516b221,2026-12-11T23:00:11Z
 2026,December,US Gov West 1 - Multiple services (Degraded Performance),"Impact Summary
 Between 07:09 UTC and 08:00 UTC December 10, 2026, customers using Databricks on AWS in US Gov West 1 may have experienced degraded availability with Serverless Compute, Databricks Apps, and Jobs. Affected customers may have encountered serverless workload start failures, application launch or deployment errors, or jobs that failed to start or complete during this window.
 
@@ -13,7 +43,7 @@ The issue has been resolved, and all affected services have been restored.
 Next Update
 This is the final update for this incident.
 
-We apologize for any inconvenience this may have caused. If you require further details about this incident, please submit a support ticket or contact help@databricks.com.",RESOLVED,"Compute, Databricks Apps, Lakeflow",US Gov West 1,https://status.databricks.com/pages/incident/5cf02dde58a00904bda41926/6b1a52f8fce46303d37c0b5f,2026-12-10T22:08:10Z
+We apologize for any inconvenience this may have caused. If you require further details about this incident, please submit a support ticket or contact help@databricks.com.",RESOLVED,"Compute, Databricks Apps, Lakeflow",US Gov West 1,https://status.databricks.com/pages/incident/5cf02dde58a00904bda41926/6b1a52f8fce46303d37c0b5f,2026-12-11T23:00:11Z
 2026,December,Multiple regions - Compute (Degraded Performance),"Impact Summary
 Between 05:00 UTC and 06:20 UTC on December 08, 2026, customers using Databricks may have experienced degraded availability with Serverless Compute. Affected customers may have been unable to start or run serverless workloads for notebooks, workflows, and Lakeflow pipelines during this window.
 
@@ -28,7 +58,7 @@ The issue has been resolved, and all affected services have been restored.
 Next Update
 This is the final update for this incident.
 
-We apologize for any inconvenience this may have caused. If you require further details about this incident, please submit a support ticket or contact help@databricks.com.",RESOLVED,Compute,"CA Central 1, EU West 2, AP Northeast 1",https://status.databricks.com/pages/incident/5cf02dde58a00904bda41926/6b179b59e514dd03d9640a16,2026-12-10T22:08:10Z
+We apologize for any inconvenience this may have caused. If you require further details about this incident, please submit a support ticket or contact help@databricks.com.",RESOLVED,Compute,"CA Central 1, EU West 2, AP Northeast 1",https://status.databricks.com/pages/incident/5cf02dde58a00904bda41926/6b179b59e514dd03d9640a16,2026-12-11T23:00:11Z
 2026,December,Multiple regions - Lakebase (Service Disruption),"Impact Summary
 Between 16:53 UTC and 18:38 UTC on December 4, 2026, customers using Databricks may have experienced degraded availability with Lakebase. Affected customers may have been unable to create, access, or operate Lakebase databases and related workloads.
 
@@ -46,4 +76,4 @@ The issue is resolved, and service is operational. No customer action is require
 Next Update
 This is the final update for this incident.
 
-We apologize for any inconvenience this may have caused. If you require further details about this incident, please submit a support ticket or contact help@databricks.com.",RESOLVED,Lakebase,"CA Central 1, EU West 1, EU West 2, EU West 3, EU Central 1, US East 1, US East 2, US West 2, SA East 1, AP South 1, AP Southeast 1, AP Southeast 2, AP Southeast 3, AP Northeast 1, AP Northeast 2",https://status.databricks.com/pages/incident/5cf02dde58a00904bda41926/6b12f9939e1b3003d67e6907,2026-12-10T22:08:10Z
+We apologize for any inconvenience this may have caused. If you require further details about this incident, please submit a support ticket or contact help@databricks.com.",RESOLVED,Lakebase,"CA Central 1, EU West 1, EU West 2, EU West 3, EU Central 1, US East 1, US East 2, US West 2, SA East 1, AP South 1, AP Southeast 1, AP Southeast 2, AP Southeast 3, AP Northeast 1, AP Northeast 2",https://status.databricks.com/pages/incident/5cf02dde58a00904bda41926/6b12f9939e1b3003d67e6907,2026-12-11T23:00:11Z
